@@ -46,3 +46,23 @@ The objective of this project is to analyze road accident data and develop an in
 
 ## Dashbaord
 <img width="1856" height="779" alt="Road accident dashboard" src="https://github.com/user-attachments/assets/1badbbdd-165b-4558-9230-73332c283acb" />
+
+## Dashboard Overview & Key Insights
+The Road Accident Dashboard provides a visual summary of key accident statistics. It includes charts for:
+- Total Accidents by Year
+- Accident Severity Distribution
+- Casualties by Vehicle Type
+- Accidents by Road Type & Weather Conditions
+- Monthly/Seasonal Accident Trends
+
+Key Insights:
+- Accident rates are higher during certain months (seasonal trends).
+- Two-wheeler vehicles contribute to a large proportion of accidents.
+- Severe accidents are more frequent during poor weather and night-time.
+- Highways show more fatal accidents compared to city roads.
+
+## Conclusion & Future Scope
+The project successfully demonstrates how raw accident data can be transformed into an insightful dashboard. The findings highlight critical areas for improving road safety. Future enhancements could include:
+- Integration with real-time accident data sources.
+- Predictive analytics to forecast accident hotspots.
+- Automating dashboard refresh with Power BI or Python.
